@@ -92,7 +92,7 @@
         <!-- CVE-2026-65182, CVE-2026-65905, CVE-2026-68525 -->
         <opentelemetry.version>1.67.0</opentelemetry.version>
         <!-- CVE-2026-118259 -->
-        <org.json.version>20260719</org.json.version>
+        <org.json.version>20260814</org.json.version>
         <!-- CVE-2026-59171 -->
     </properties>
 
